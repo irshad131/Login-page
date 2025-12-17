@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prism Flux | Access Portal</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="prism-bg"></div> 
+    
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="header">
+                <h2 id="auth-title">Neural Interface Login</h2>
+                <p class="subtitle" id="auth-subtitle">Sign in to continue to the Neural Core</p>
+            </div>
+
+            <form id="auth-form">
+                <div class="input-group">
+                    <label id="label-email">Access ID</label>
+                    <input type="email" id="email" required placeholder="Email address">
+                </div>
+
+                <div class="input-group">
+                    <label id="label-pass">Security Key</label>
+                    <input type="password" id="password" required placeholder="Password">
+                    <span id="togglePassword" class="eye-toggle" onclick="togglePasswordVisibility()">👁️</span>
+                </div>
+
+                <button type="submit" id="main-btn">Sign In</button>
+            </form>
+
+            <div class="separator">
+                <span>or continue with</span>
+            </div>
+
+            <div class="social-grid">
+                <button class="social-btn" onclick="handleSocial('Google')">
+                    <img src="https://www.svgrepo.com/show/355037/google.svg" alt="Google">
+                </button>
+                <button class="social-btn" onclick="handleSocial('GitHub')">
+                    <img src="https://www.svgrepo.com/show/512317/github-142.svg" alt="GitHub">
+                </button>
+                <button class="social-btn" onclick="handleSocial('Microsoft')">
+                    <img src="https://www.svgrepo.com/show/354067/microsoft-icon.svg" alt="Microsoft">
+                </button>
+            </div>
+
+            <div class="toggle-link">
+                <p id="toggle-text">Don't have an account? <span onclick="switchMode()">Request Access (Sign Up)</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
